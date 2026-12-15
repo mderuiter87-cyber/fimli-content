@@ -34,7 +34,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://www.googleapis.com/youtube/v3"
-MAX_DURATION_SECONDS = 15 * 60  # bovengrens van de ouderinstelling (2-15 minuten)
+MAX_DURATION_SECONDS = 40 * 60  # langste filmpje in de feed; de app speelt het in stukjes
 MIN_DURATION_SECONDS = 60  # geen Shorts
 VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 CHANNEL_ID = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
@@ -113,7 +113,8 @@ def check_video(item: dict, channel: dict) -> dict | None:
     """Geeft de feed-regel voor een filmpje, of None als het afvalt.
 
     Eisen: van het kanaal uit de witte lijst, Made for Kids, insluitbaar,
-    openbaar, geen live-uitzending en 1 tot 15 minuten lang.
+    openbaar, geen live-uitzending en 1 tot 40 minuten lang. Een kanaal kan
+    met minVideoSeconds een eigen ondergrens hebben (korte filmpjes zijn daar reclame).
     """
     status = item.get("status", {})
     snippet = item.get("snippet", {})
@@ -129,7 +130,8 @@ def check_video(item: dict, channel: dict) -> dict | None:
     if snippet.get("liveBroadcastContent", "none") != "none":
         return None
     duration = parse_duration(details.get("duration", ""))
-    if duration < MIN_DURATION_SECONDS or duration > MAX_DURATION_SECONDS:
+    shortest = max(MIN_DURATION_SECONDS, int(channel.get("minVideoSeconds", 0) or 0))
+    if duration < shortest or duration > MAX_DURATION_SECONDS:
         return None
     if not VIDEO_ID.match(item.get("id", "")):
         return None

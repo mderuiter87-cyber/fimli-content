@@ -88,12 +88,19 @@ class BuildFeedTest(unittest.TestCase):
             {"status__madeForKids": False},
             {"status__embeddable": False},
             {"status__privacyStatus": "unlisted"},
-            {"contentDetails__duration": "PT16M"},
+            {"contentDetails__duration": "PT41M"},
             {"contentDetails__duration": "PT30S"},
             {"snippet__liveBroadcastContent": "live"},
             {"snippet__channelId": "UCxxxxxxxxxxxxxxxxxxxxxx"},
         ):
             self.assertIsNone(build_feed.check_video(video("abcdefghijk", cid, **overrides), channel), overrides)
+
+    def test_ondergrens_per_kanaal(self):
+        channel = {**CHANNELS[0], "minVideoSeconds": 420}
+        cid = channel["channelId"]
+        self.assertIsNone(build_feed.check_video(video("abcdefghijk", cid), channel))
+        long = build_feed.check_video(video("abcdefghijk", cid, contentDetails__duration="PT16M"), channel)
+        self.assertEqual(long["durationSeconds"], 960)
 
     def test_regio(self):
         channel = CHANNELS[0]
@@ -110,7 +117,9 @@ class BuildFeedTest(unittest.TestCase):
         self.assertLess(units, 200)
         self.assertEqual(units, len(api.calls))
         self.assertNotIn("search", {endpoint for endpoint, _ in api.calls})
-        self.assertEqual(len(feed["videos"]), 15 * len(CHANNELS))
+        # Kanalen met een ondergrens laten de korte testfilmpjes vallen.
+        zonder_ondergrens = [c for c in CHANNELS if not c.get("minVideoSeconds")]
+        self.assertEqual(len(feed["videos"]), 15 * len(zonder_ondergrens))
         self.assertEqual(feed["version"], 30_000_000)
         allowed = {c["channelId"] for c in CHANNELS}
         for entry in feed["videos"]:

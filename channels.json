@@ -1,18 +1,17 @@
 {
- "version": 2,
- "updatedAt": "2026-12-14T23:55:00+01:00",
+ "version": 4,
+ "updatedAt": "2026-12-15T22:30:00+01:00",
  "app": "Fimli",
- "bundleId": "nl.mderuiter.fimli",
+ "bundleId": "nl.fimli.app",
  "enabledLanguages": [
   "nl",
-  "en"
- ],
- "futureLanguages": [
+  "en",
   "de",
   "fr",
   "es",
   "ar"
  ],
+ "futureLanguages": [],
  "rules": {
   "maxVideoSeconds": 420,
   "minVideoSeconds": 60,
@@ -26,10 +25,10 @@
   "maxMinutesPerDayPerChild": 60
  },
  "futureLanguageChannels": {
-  "de": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren",
-  "fr": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren",
-  "es": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren",
-  "ar": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren"
+  "de": "Kanalen toegevoegd op 15-12-2026; filmpjes nog per stuk controleren (made for kids, insluitbaar, duur) met de Data API.",
+  "fr": "Kanalen toegevoegd op 15-12-2026; filmpjes nog per stuk controleren (made for kids, insluitbaar, duur) met de Data API.",
+  "es": "Kanalen toegevoegd op 15-12-2026; filmpjes nog per stuk controleren (made for kids, insluitbaar, duur) met de Data API.",
+  "ar": "Kanalen toegevoegd op 15-12-2026; filmpjes nog per stuk controleren (made for kids, insluitbaar, duur) met de Data API."
  },
  "blockedVideoIds": [],
  "channels": [
@@ -71,7 +70,7 @@
    "channelId": "UCefhjBQbDVq0oqpoFBLuJrg",
    "uploadsPlaylistId": "UUefhjBQbDVq0oqpoFBLuJrg",
    "handle": "@PAWPatrolNederlands",
-   "title": "PAW Patrol Nederlands - Offici\u00eble Kanaal",
+   "title": "PAW Patrol Nederlands - Officiële Kanaal",
    "name": "PAW Patrol Nederlands",
    "url": "https://www.youtube.com/@PAWPatrolNederlands",
    "languages": [
@@ -195,14 +194,13 @@
    "description": "Vlad en Niki spelen, knutselen en ontdekken.",
    "officialVerified": true,
    "enabled": true,
-   "sampleSuitableVideoIds": [
-    "2UXz_cw9HAw"
-   ],
-   "note": "Sommige video's zijn gesponsord (bijv. smartwatches). Controleer titels; ouders kunnen blokkeren.",
+   "sampleSuitableVideoIds": [],
+   "note": "Alleen filmpjes van 7 tot 20 minuten: alles korter is gesponsord of een Short. Kinderen zien ze pas als de ouder de maximale lengte verhoogt (standaard 7 minuten).",
    "topicTags": [
     "play",
     "family"
-   ]
+   ],
+   "minVideoSeconds": 420
   },
   {
    "channelId": "UCBC4RQhCJWhM91DD9tY8Kcw",
@@ -731,7 +729,7 @@
    "channelId": "UCcdwLMPsaU2ezNSJU1nFoBQ",
    "uploadsPlaylistId": "UUcdwLMPsaU2ezNSJU1nFoBQ",
    "handle": "@Pinkfong",
-   "title": "Baby Shark - Pinkfong Kids\u2019 Songs & Stories",
+   "title": "Baby Shark - Pinkfong Kids’ Songs & Stories",
    "name": "Pinkfong",
    "url": "https://www.youtube.com/@Pinkfong",
    "languages": [
@@ -1273,6 +1271,524 @@
    ],
    "topicTags": [
     "animals"
+   ]
+  },
+  {
+   "channelId": "UC_CiTdr3FjC5LJYTRCaYe3Q",
+   "uploadsPlaylistId": "UU_CiTdr3FjC5LJYTRCaYe3Q",
+   "handle": "@vladundniki",
+   "title": "Vlad und Niki",
+   "name": "Vlad und Niki",
+   "url": "https://www.youtube.com/@vladundniki",
+   "languages": [
+    "de"
+   ],
+   "ageRange": [
+    3,
+    9
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "spelen-en-leren",
+   "description": "Vlad en Niki in het Duits.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Alleen filmpjes van 7 tot 20 minuten: alles korter is gesponsord of een Short. Kinderen zien ze pas als de ouder de maximale lengte verhoogt (standaard 7 minuten).",
+   "topicTags": [
+    "play",
+    "family"
+   ],
+   "minVideoSeconds": 420
+  },
+  {
+   "channelId": "UCTsPDENL6UTfdIExrWO2NlQ",
+   "uploadsPlaylistId": "UUTsPDENL6UTfdIExrWO2NlQ",
+   "handle": "@vladynikishow",
+   "title": "Vlad y Niki Show",
+   "name": "Vlad y Niki Show",
+   "url": "https://www.youtube.com/@vladynikishow",
+   "languages": [
+    "es"
+   ],
+   "ageRange": [
+    3,
+    9
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "spelen-en-leren",
+   "description": "Vlad en Niki in het Spaans.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Alleen filmpjes van 7 tot 20 minuten: alles korter is gesponsord of een Short. Kinderen zien ze pas als de ouder de maximale lengte verhoogt (standaard 7 minuten).",
+   "topicTags": [
+    "play",
+    "family"
+   ],
+   "minVideoSeconds": 420
+  },
+  {
+   "channelId": "UCoxoYSL3rFXB7JSELiI5V1w",
+   "uploadsPlaylistId": "UUoxoYSL3rFXB7JSELiI5V1w",
+   "handle": "@vladandnikiarab",
+   "title": "Vlad and Niki ARA",
+   "name": "Vlad and Niki ARA",
+   "url": "https://www.youtube.com/@vladandnikiarab",
+   "languages": [
+    "ar"
+   ],
+   "ageRange": [
+    3,
+    9
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "spelen-en-leren",
+   "description": "Vlad en Niki in het Arabisch.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Alleen filmpjes van 7 tot 20 minuten: alles korter is gesponsord of een Short. Kinderen zien ze pas als de ouder de maximale lengte verhoogt (standaard 7 minuten).",
+   "topicTags": [
+    "play",
+    "family"
+   ],
+   "minVideoSeconds": 420
+  },
+  {
+   "channelId": "UCNclt7O1bO7hz8Mari68neg",
+   "uploadsPlaylistId": "UUNclt7O1bO7hz8Mari68neg",
+   "handle": "@PeppaPigDeutschOffizieller",
+   "title": "Peppa Pig Deutsch - Offizieller Kanal",
+   "name": "Peppa Pig Deutsch - Offizieller Kanal",
+   "url": "https://www.youtube.com/@PeppaPigDeutschOffizieller",
+   "languages": [
+    "de"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Peppa Pig in het Duits.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Recente uploads zijn vooral livestreams en lange compilaties.",
+   "topicTags": [
+    "family",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCcOc3TjyW-utzRMOB7CXDEA",
+   "uploadsPlaylistId": "UUcOc3TjyW-utzRMOB7CXDEA",
+   "handle": "@BlueyDeutschOffiziellerKanal",
+   "title": "Bluey - Deutsch Offizieller Kanal",
+   "name": "Bluey - Deutsch Offizieller Kanal",
+   "url": "https://www.youtube.com/@BlueyDeutschOffiziellerKanal",
+   "languages": [
+    "de"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Bluey in het Duits.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "family",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCXptamDYEVcU4JCio30hYTw",
+   "uploadsPlaylistId": "UUXptamDYEVcU4JCio30hYTw",
+   "handle": "@peppapigfrancaisofficielle",
+   "title": "Peppa Pig Français - Chaîne Officielle",
+   "name": "Peppa Pig Français - Chaîne Officielle",
+   "url": "https://www.youtube.com/@peppapigfrancaisofficielle",
+   "languages": [
+    "fr"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Peppa Pig in het Frans.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "family",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCrGR1w7FATM8OiK_EzN3GAw",
+   "uploadsPlaylistId": "UUrGR1w7FATM8OiK_EzN3GAw",
+   "handle": "@BlueyFrancais",
+   "title": "Bluey - Français Chaîne Officielle",
+   "name": "Bluey - Français Chaîne Officielle",
+   "url": "https://www.youtube.com/@BlueyFrancais",
+   "languages": [
+    "fr"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Bluey in het Frans.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "family",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UC8I-UIlXPNS4luC4iV7dRdQ",
+   "uploadsPlaylistId": "UU8I-UIlXPNS4luC4iV7dRdQ",
+   "handle": "@Titounis",
+   "title": "Titounis",
+   "name": "Titounis",
+   "url": "https://www.youtube.com/@Titounis",
+   "languages": [
+    "fr"
+   ],
+   "ageRange": [
+    1,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Franse kinderliedjes en versjes.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "music"
+   ]
+  },
+  {
+   "channelId": "UC0pHdbHRCREJJQhGSUDH61g",
+   "uploadsPlaylistId": "UU0pHdbHRCREJJQhGSUDH61g",
+   "handle": "@pocoyofrench",
+   "title": "Pocoyo Français - Chaîne Officielle",
+   "name": "Pocoyo Français - Chaîne Officielle",
+   "url": "https://www.youtube.com/@pocoyofrench",
+   "languages": [
+    "fr"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Pocoyo in het Frans.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Bij Pocoyo Engels was veel niet insluitbaar; per filmpje controleren.",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCrreHSUa5rnuCVDeO8dX4eA",
+   "uploadsPlaylistId": "UUrreHSUa5rnuCVDeO8dX4eA",
+   "handle": "@PeppaPigEspanolLatinoOficial",
+   "title": "Peppa Pig Español Latino - Canal Oficial",
+   "name": "Peppa Pig Español Latino - Canal Oficial",
+   "url": "https://www.youtube.com/@PeppaPigEspanolLatinoOficial",
+   "languages": [
+    "es"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Peppa Pig in het Spaans.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "family",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCYvpkMpzo1S_rmcj2Axmbig",
+   "uploadsPlaylistId": "UUYvpkMpzo1S_rmcj2Axmbig",
+   "handle": "@BlueyEspanol",
+   "title": "Bluey - Español Canal Oficial",
+   "name": "Bluey - Español Canal Oficial",
+   "url": "https://www.youtube.com/@BlueyEspanol",
+   "languages": [
+    "es"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Bluey in het Spaans.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "family",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCnB5W_ZJgiDFnklejRGADxw",
+   "uploadsPlaylistId": "UUnB5W_ZJgiDFnklejRGADxw",
+   "handle": "@pocoyo",
+   "title": "Pocoyó Español - Canal Oficial",
+   "name": "Pocoyó Español - Canal Oficial",
+   "url": "https://www.youtube.com/@pocoyo",
+   "languages": [
+    "es"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Pocoyo in het Spaans.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Bij Pocoyo Engels was veel niet insluitbaar; per filmpje controleren.",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCHnhz7XCP6Zx6l22npF-yWA",
+   "uploadsPlaylistId": "UUHnhz7XCP6Zx6l22npF-yWA",
+   "handle": "@BabyBusAR",
+   "title": "BabyBus Arabic TV",
+   "name": "BabyBus Arabic TV",
+   "url": "https://www.youtube.com/@BabyBusAR",
+   "languages": [
+    "ar"
+   ],
+   "ageRange": [
+    1,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Liedjes en leerfilmpjes van BabyBus in het Arabisch.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "music",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UC2mcPN2YDX31oaLnfZScx_g",
+   "uploadsPlaylistId": "UU2mcPN2YDX31oaLnfZScx_g",
+   "handle": "@AdamWaMishmish",
+   "title": "Adam & Mishmish - Arabic Songs For Kids",
+   "name": "Adam & Mishmish - Arabic Songs For Kids",
+   "url": "https://www.youtube.com/@AdamWaMishmish",
+   "languages": [
+    "ar"
+   ],
+   "ageRange": [
+    1,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Arabische leerliedjes over letters, cijfers en kleuren.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "music",
+    "letters",
+    "counting"
+   ]
+  },
+  {
+   "channelId": "UCu7WS26vJdvMwHajtXoijSQ",
+   "uploadsPlaylistId": "UUu7WS26vJdvMwHajtXoijSQ",
+   "handle": "@BlippiArabic",
+   "title": "Blippi Arabic",
+   "name": "Blippi Arabic",
+   "url": "https://www.youtube.com/@BlippiArabic",
+   "languages": [
+    "ar"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "leren",
+   "description": "Blippi ontdekt de wereld, in het Arabisch.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "vehicles",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCKS1HX4moHCcDBZnM9k4giw",
+   "uploadsPlaylistId": "UUKS1HX4moHCcDBZnM9k4giw",
+   "handle": "@Booba",
+   "title": "Booba - Cartoon for Kids",
+   "name": "Booba - Cartoon for Kids",
+   "url": "https://www.youtube.com/@Booba",
+   "languages": [
+    "geen"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Booba ontdekt de wereld, zonder woorden.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "play"
    ]
   }
  ]
