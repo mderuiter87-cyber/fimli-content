@@ -1,0 +1,43 @@
+# Dagelijkse feed voor Fimli (bouwplan 7.4).
+# Dit bestand hoort in de openbare repository `fimli-content`, niet in de
+# app-repository. Zet de API-sleutel in die repository als secret
+# YOUTUBE_API_KEY (Settings > Secrets and variables > Actions) en zet
+# GitHub Pages aan op de branch `main`, map `/`.
+name: Feed bijwerken
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # elke dag om 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests van het script
+        run: python3 -m unittest test_build_feed.py
+      - name: feed.json bouwen
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 build_feed.py --channels channels.json --out feed.json
+      - name: Controleren dat het bestand geldig is
+        run: python3 -c "import json; d = json.load(open('feed.json')); assert isinstance(d['version'], int) and d['videos']"
+      - name: Publiceren
+        run: |
+          git config user.name "fimli-feed"
+          git config user.email "fimli-feed@users.noreply.github.com"
+          git add feed.json
+          git diff --cached --quiet || git commit -m "Feed bijgewerkt"
+          git push
