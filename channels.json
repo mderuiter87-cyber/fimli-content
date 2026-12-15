@@ -1,0 +1,1279 @@
+{
+ "version": 2,
+ "updatedAt": "2026-12-14T23:55:00+01:00",
+ "app": "Fimli",
+ "bundleId": "nl.mderuiter.fimli",
+ "enabledLanguages": [
+  "nl",
+  "en"
+ ],
+ "futureLanguages": [
+  "de",
+  "fr",
+  "es",
+  "ar"
+ ],
+ "rules": {
+  "maxVideoSeconds": 420,
+  "minVideoSeconds": 60,
+  "excludeShorts": true,
+  "excludeLive": true,
+  "requireMadeForKids": true,
+  "requireEmbeddable": true,
+  "videosPerReward": 1,
+  "gamesPerVideo": 2,
+  "maxVideosPerDay": 3,
+  "maxMinutesPerDayPerChild": 60
+ },
+ "futureLanguageChannels": {
+  "de": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren",
+  "fr": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren",
+  "es": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren",
+  "ar": "TODO: offici\u00eble made-for-kids-kanalen zoeken en ID's verifi\u00ebren"
+ },
+ "blockedVideoIds": [],
+ "channels": [
+  {
+   "channelId": "UCSVSJ1OCSv5ClFgKFTHIDew",
+   "uploadsPlaylistId": "UUSVSJ1OCSv5ClFgKFTHIDew",
+   "handle": "@PAWPatrolOfficial",
+   "title": "PAW Patrol Official & Friends",
+   "name": "PAW Patrol Official & Friends",
+   "url": "https://www.youtube.com/@PAWPatrolOfficial",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    7
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "avontuur",
+   "description": "Avonturen van de pups van PAW Patrol.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "Ye1Ka4BUcqY"
+   ],
+   "topicTags": [
+    "animals",
+    "rescue"
+   ]
+  },
+  {
+   "channelId": "UCefhjBQbDVq0oqpoFBLuJrg",
+   "uploadsPlaylistId": "UUefhjBQbDVq0oqpoFBLuJrg",
+   "handle": "@PAWPatrolNederlands",
+   "title": "PAW Patrol Nederlands - Offici\u00eble Kanaal",
+   "name": "PAW Patrol Nederlands",
+   "url": "https://www.youtube.com/@PAWPatrolNederlands",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    7
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "avontuur",
+   "description": "Nederlandstalige avonturen van PAW Patrol.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "lzQOV5l8xQM",
+    "7mPjn9wxT-0"
+   ],
+   "topicTags": [
+    "animals",
+    "rescue"
+   ]
+  },
+  {
+   "channelId": "UCAOtE1V7Ots4DjM8JLlrYgg",
+   "uploadsPlaylistId": "UUAOtE1V7Ots4DjM8JLlrYgg",
+   "handle": "@PeppaPigOfficial",
+   "title": "Peppa Pig - Official Channel",
+   "name": "Peppa Pig Official",
+   "url": "https://www.youtube.com/@PeppaPigOfficial",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Peppa Pig en haar familie.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Geen video's van 1-7 min gevonden in de laatste 100 uploads (alleen lange livestreams/compilaties en Shorts). Blijft aan; levert pas iets als er korte uploads komen. NL-kanaal Peppa Pig Nederlands heeft wel korte video's.",
+   "topicTags": [
+    "animals",
+    "family"
+   ]
+  },
+  {
+   "channelId": "UCwNR9UNtcgzmRmNewxjsbmg",
+   "uploadsPlaylistId": "UUwNR9UNtcgzmRmNewxjsbmg",
+   "handle": "@PeppaPigNederlandsOfficial",
+   "title": "Peppa Pig Nederlands - Officieel Kanaal",
+   "name": "Peppa Pig Nederlands",
+   "url": "https://www.youtube.com/@PeppaPigNederlandsOfficial",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Nederlandstalige Peppa Pig-afleveringen.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "HLbCR-U6aoc"
+   ],
+   "topicTags": [
+    "animals",
+    "family"
+   ]
+  },
+  {
+   "channelId": "UCvlE5gTbOvjiolFlEm-c_Ow",
+   "uploadsPlaylistId": "UUvlE5gTbOvjiolFlEm-c_Ow",
+   "handle": "@VladandNiki",
+   "title": "Vlad and Niki",
+   "name": "Vlad and Niki",
+   "url": "https://www.youtube.com/@VladandNiki",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    3,
+    9
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "spelen-en-leren",
+   "description": "Vlad en Niki spelen, knutselen en ontdekken.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "2UXz_cw9HAw"
+   ],
+   "note": "Sommige video's zijn gesponsord (bijv. smartwatches). Controleer titels; ouders kunnen blokkeren.",
+   "topicTags": [
+    "play",
+    "family"
+   ]
+  },
+  {
+   "channelId": "UCBC4RQhCJWhM91DD9tY8Kcw",
+   "uploadsPlaylistId": "UUBC4RQhCJWhM91DD9tY8Kcw",
+   "handle": "@BumbaNL",
+   "title": "Bumba NL",
+   "name": "Bumba",
+   "url": "https://www.youtube.com/@BumbaNL",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Liedjes, dansjes en knuffelgym met Bumba.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "wYHiP6UiOCM",
+    "4CRoPA_4dZk",
+    "00IzBp7alCY",
+    "OfAuAyf6Rdo",
+    "r3-rR0WdvIs",
+    "v6hn0OqJIhQ",
+    "N7SOS-t8dIc",
+    "jIghZcZ5GX8",
+    "sdl7BQg5UBU",
+    "iqjn48jzt1g",
+    "G7dcjZhe5-0"
+   ],
+   "topicTags": [
+    "music",
+    "colors"
+   ]
+  },
+  {
+   "channelId": "UCHGtQm3ygBLNxPDYRg_sBTQ",
+   "uploadsPlaylistId": "UUHGtQm3ygBLNxPDYRg_sBTQ",
+   "handle": "@Studio100",
+   "title": "Studio 100",
+   "name": "Studio 100",
+   "url": "https://www.youtube.com/@Studio100",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    6,
+    99
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "musical-promo",
+   "description": "Hoofdkanaal van Studio 100: vooral musicals en shows voor een breed publiek.",
+   "officialVerified": false,
+   "enabled": false,
+   "sampleSuitableVideoIds": [],
+   "note": "NIET GESCHIKT: alle 15 recente uploads zijn niet made for kids (musicals, shows, promo). Standaard uitgeschakeld. Gebruik Studio100 miniKIDS.",
+   "topicTags": [
+    "music"
+   ]
+  },
+  {
+   "channelId": "UC0r5dNOVZVZ1ZAZhjPcU0Ag",
+   "uploadsPlaylistId": "UU0r5dNOVZVZ1ZAZhjPcU0Ag",
+   "handle": "@Studio100miniKIDS",
+   "title": "Studio100 miniKIDS",
+   "name": "Studio100 miniKIDS",
+   "url": "https://www.youtube.com/@Studio100miniKIDS",
+   "languages": [
+    "en",
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Studio 100 miniKIDS: korte kinderseries (o.a. Vegesaurs).",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "music"
+   ]
+  },
+  {
+   "channelId": "UCbCmjCuTUZos6Inko4u57UQ",
+   "uploadsPlaylistId": "UUbCmjCuTUZos6Inko4u57UQ",
+   "handle": "@cocomelon",
+   "title": "Cocomelon - Nursery Rhymes",
+   "name": "Cocomelon",
+   "url": "https://www.youtube.com/@cocomelon",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    4
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "CoComelon: kinderliedjes en animatie voor peuters.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "0kUNUHrecLc",
+    "be8STh12__0",
+    "NdiYz20K27Q",
+    "cQMp_6XyCmg",
+    "seDeVYHihLs",
+    "fUexCd2jzdU"
+   ],
+   "topicTags": [
+    "music",
+    "family"
+   ]
+  },
+  {
+   "channelId": "UCT3w8xSeYPl1gFnkPwDV_dA",
+   "uploadsPlaylistId": "UUT3w8xSeYPl1gFnkPwDV_dA",
+   "handle": "@CoComelonNederlands",
+   "title": "CoComelon Nederlands - Kinderliedjes",
+   "name": "CoComelon Nederlands",
+   "url": "https://www.youtube.com/@CoComelonNederlands",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    1,
+    4
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Nederlandstalige CoComelon-kinderliedjes.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "2_YbC438ruk",
+    "lPDaDflFERs",
+    "8o6pjNlVRj0",
+    "qNbhK1MxPao"
+   ],
+   "topicTags": [
+    "music",
+    "family"
+   ]
+  },
+  {
+   "channelId": "UCVzLLZkDuFGAE2BGdBuBNBg",
+   "uploadsPlaylistId": "UUVzLLZkDuFGAE2BGdBuBNBg",
+   "handle": "@BlueyOfficialChannel",
+   "title": "Bluey - Official Channel",
+   "name": "Bluey Official",
+   "url": "https://www.youtube.com/@BlueyOfficialChannel",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Bluey: verhalen over spelen en familie.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "Z2NlQk6ZO9k"
+   ],
+   "topicTags": [
+    "animals",
+    "family",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCtjHPDNFNLi_f5MjukpAOWg",
+   "uploadsPlaylistId": "UUtjHPDNFNLi_f5MjukpAOWg",
+   "handle": "@Bluey-OfficieelNederland",
+   "title": "Bluey - Officieel Nederlands kanaal",
+   "name": "Bluey NL",
+   "url": "https://www.youtube.com/@Bluey-OfficieelNederland",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Nederlandstalige Bluey-afleveringen.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "zPEvy56GJpk",
+    "5G7HUpMZ7Zk",
+    "iYJmL_5kXAo"
+   ],
+   "topicTags": [
+    "animals",
+    "family",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCKvUKaPt2KzudgmnvGewQcQ",
+   "uploadsPlaylistId": "UUKvUKaPt2KzudgmnvGewQcQ",
+   "handle": "@nijntje",
+   "title": "nijntje",
+   "name": "nijntje",
+   "url": "https://www.youtube.com/@nijntje",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "nijntje: korte verhaaltjes, nu vooral als lange compilaties.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Geen video's van 1-7 min in de laatste 100 uploads (compilaties van 24-54 min en Shorts). Levert nu niets aan de feed.",
+   "topicTags": [
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCTjqRlLLqGUv2fkklU-Ntiw",
+   "uploadsPlaylistId": "UUTjqRlLLqGUv2fkklU-Ntiw",
+   "handle": "@OfficialMiffy",
+   "title": "Miffy",
+   "name": "Miffy",
+   "url": "https://www.youtube.com/@OfficialMiffy",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Miffy: korte verhaaltjes, nu vooral als lange compilaties.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Geen video's van 1-7 min in de laatste 100 uploads (compilaties van 24-60 min). Alternatief voor Engels: Miffy & Friends - English.",
+   "topicTags": [
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCq-phhvqJi5_5CTMBh0JfeA",
+   "uploadsPlaylistId": "UUq-phhvqJi5_5CTMBh0JfeA",
+   "handle": "@MiffyEnglish",
+   "title": "Miffy & Friends - English",
+   "name": "Miffy & Friends",
+   "url": "https://www.youtube.com/@MiffyEnglish",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Miffy & Friends: losse korte afleveringen (kanaal uploadt niet meer sinds 2018).",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "O8VXp1vnCB0",
+    "PafQvmBErYk",
+    "NRzl0NB4S68",
+    "c6uag_ac_qA",
+    "Z2udzk1G2_4",
+    "hJx96m8LmC8",
+    "LSfWOwyrlL8",
+    "oYl1mnLz4bo",
+    "yfh5NCUU7Ss",
+    "dL3Ws2_g48Q",
+    "mvDLcefqsw4",
+    "6Hz9zeYrQic",
+    "yu17rFm40MA"
+   ],
+   "note": "Geen nieuwe uploads sinds 2018; bestaande korte afleveringen zijn wel geschikt.",
+   "topicTags": [
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UC5PYHgAzJ1wLEidB58SK6Xw",
+   "uploadsPlaylistId": "UU5PYHgAzJ1wLEidB58SK6Xw",
+   "handle": "@Blippi",
+   "title": "Blippi - Educational Videos for Kids",
+   "name": "Blippi",
+   "url": "https://www.youtube.com/@Blippi",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    3,
+    8
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "leren",
+   "description": "Blippi ontdekt voertuigen, dieren en beroepen.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "nature",
+    "vehicles"
+   ]
+  },
+  {
+   "channelId": "UClGH2tkl7zft73H2Z3iWLZg",
+   "uploadsPlaylistId": "UUlGH2tkl7zft73H2Z3iWLZg",
+   "handle": "@sesamstraat310",
+   "title": "Sesamstraat",
+   "name": "Sesamstraat",
+   "url": "https://www.youtube.com/@sesamstraat310",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "leren",
+   "description": "Sesamstraat: liedjes en sketches (kanaal uploadt niet meer sinds 2019).",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "vcSr0-V5DvA",
+    "UUObP1uMkp8",
+    "3Ey0QZi_Tgk",
+    "CY8aT1Rifeg",
+    "3ev6HTKsrMc",
+    "Qls75mlYP2E",
+    "EsvWae0a9Vg",
+    "5cyEsTbAtYM",
+    "g8XWT4ZQJBk",
+    "RlZrbYBZ-cE",
+    "zXBYXQTtBu8",
+    "BQjRX1v-QHs",
+    "Y5exOcnYYQ8"
+   ],
+   "note": "Geen nieuwe uploads sinds 2019; bestaande korte filmpjes zijn wel geschikt.",
+   "topicTags": [
+    "letters",
+    "counting"
+   ]
+  },
+  {
+   "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+   "uploadsPlaylistId": "UUoookXUzPciGrEZEXmh4Jjg",
+   "handle": "@SesameStreet",
+   "title": "Sesame Street",
+   "name": "Sesame Street",
+   "url": "https://www.youtube.com/@SesameStreet",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "leren",
+   "description": "Sesame Street: letters, cijfers en liedjes met Elmo en vrienden.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "60uahYsxiUU",
+    "adeEtKFF18E"
+   ],
+   "topicTags": [
+    "letters",
+    "counting"
+   ]
+  },
+  {
+   "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
+   "uploadsPlaylistId": "UULsooMJoIpl_7ux2jvdPB-Q",
+   "handle": "@SuperSimpleSongs",
+   "title": "Super Simple Songs - Kids Songs",
+   "name": "Super Simple Songs",
+   "url": "https://www.youtube.com/@SuperSimpleSongs",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Super Simple Songs: eenvoudige Engelse kinderliedjes om mee te leren.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "16LdAdVN0q0",
+    "PIWYVP6hBEM",
+    "Ne-ZcF58px4",
+    "LuJe0ad1Ygk",
+    "uBweptmCYZg",
+    "iHP8FGwzjJg",
+    "YaFSwBg1qvg"
+   ],
+   "topicTags": [
+    "music",
+    "counting"
+   ]
+  },
+  {
+   "channelId": "UCcdwLMPsaU2ezNSJU1nFoBQ",
+   "uploadsPlaylistId": "UUcdwLMPsaU2ezNSJU1nFoBQ",
+   "handle": "@Pinkfong",
+   "title": "Baby Shark - Pinkfong Kids\u2019 Songs & Stories",
+   "name": "Pinkfong",
+   "url": "https://www.youtube.com/@Pinkfong",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Pinkfong: Baby Shark en andere kinderliedjes.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "Su2QuUN8OVw",
+    "OxqQKDxPyRI",
+    "U-WiADtLvYo"
+   ],
+   "topicTags": [
+    "music",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+   "uploadsPlaylistId": "UUPlwvN0w4qFSP1FllALB92w",
+   "handle": "@Numberblocks",
+   "title": "Numberblocks",
+   "name": "Numberblocks",
+   "url": "https://www.youtube.com/@Numberblocks",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    3,
+    7
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "leren",
+   "description": "Numberblocks: leren tellen en rekenen.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "counting",
+    "math"
+   ]
+  },
+  {
+   "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+   "uploadsPlaylistId": "UU_qs3c0ehDvZkbiEbOj6Drg",
+   "handle": "@officialalphablocks",
+   "title": "Alphablocks",
+   "name": "Alphablocks",
+   "url": "https://www.youtube.com/@officialalphablocks",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    4,
+    7
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "leren",
+   "description": "Alphablocks: letters leren en leren lezen.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "letters",
+    "reading"
+   ]
+  },
+  {
+   "channelId": "UCj_mFUb-47d9QNiJ5556LjQ",
+   "uploadsPlaylistId": "UUj_mFUb-47d9QNiJ5556LjQ",
+   "handle": "@HeyDuggeeOfficial",
+   "title": "Hey Duggee Official",
+   "name": "Hey Duggee",
+   "url": "https://www.youtube.com/@HeyDuggeeOfficial",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Hey Duggee: avonturen van de Squirrel Club.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Bijna alleen compilaties van 20-60 min; ca. 1-2 video's van <=7 min in de laatste ~100 uploads.",
+   "topicTags": [
+    "animals",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCyG6ZCj6weaA2_JvnUWWlVA",
+   "uploadsPlaylistId": "UUyG6ZCj6weaA2_JvnUWWlVA",
+   "handle": "@BingBunny",
+   "title": "Bing - Official Channel",
+   "name": "Bing",
+   "url": "https://www.youtube.com/@BingBunny",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Bing: verhalen over gevoelens en dagelijkse dingen.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "rroAQ0WrdU0"
+   ],
+   "topicTags": [
+    "animals",
+    "family"
+   ]
+  },
+  {
+   "channelId": "UCdknlZNiH-2VWrvjXkx9dJA",
+   "uploadsPlaylistId": "UUdknlZNiH-2VWrvjXkx9dJA",
+   "handle": "@pocoyoenglish",
+   "title": "Pocoyo English - Official Channel",
+   "name": "Pocoyo",
+   "url": "https://www.youtube.com/@pocoyoenglish",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Pocoyo: vrolijke leerzame avonturen.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Veel video's niet insluitbaar: 6 van de 15 recente, 58 van de laatste 100 uploads gaven oEmbed 401. Filter strikt op embeddable; oudere korte afleveringen zijn deels wel insluitbaar (7 van 29 korte in de laatste 100).",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCOk55dAgB8VnMlhaTEMeX5A",
+   "uploadsPlaylistId": "UUOk55dAgB8VnMlhaTEMeX5A",
+   "handle": "@teletubbies",
+   "title": "Teletubbies - WildBrain",
+   "name": "Teletubbies",
+   "url": "https://www.youtube.com/@teletubbies",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    4
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C"
+   ],
+   "category": "verhalen",
+   "description": "Teletubbies voor de allerkleinsten.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCM88mtSE0zRTn5ae4EbYcuw",
+   "uploadsPlaylistId": "UUM88mtSE0zRTn5ae4EbYcuw",
+   "handle": "@Pingu",
+   "title": "Pingu - Official Channel",
+   "name": "Pingu",
+   "url": "https://www.youtube.com/@Pingu",
+   "languages": [
+    "geen"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Pingu: kleianimatie zonder gesproken taal.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Laatste upload 2024-12-31. Weinig gesproken taal, dus bruikbaar voor alle talen.",
+   "topicTags": [
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCG2CL6EUjG8TVT1Tpl9nJdg",
+   "uploadsPlaylistId": "UUG2CL6EUjG8TVT1Tpl9nJdg",
+   "handle": "@msrachel",
+   "title": "Ms Rachel - Toddler Learning Videos",
+   "name": "Ms Rachel",
+   "url": "https://www.youtube.com/@msrachel",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    4
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C"
+   ],
+   "category": "leren",
+   "description": "Ms Rachel: taal, liedjes en leren voor peuters.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "note": "Vrijwel alleen video's van 30-60+ min; in de laatste 100 uploads geen geschikte video van 1-7 min gevonden. 1 video niet insluitbaar. Levert nu niets aan de feed.",
+   "topicTags": [
+    "music",
+    "letters"
+   ]
+  },
+  {
+   "channelId": "UCKAqou7V9FAWXpZd9xtOg3Q",
+   "uploadsPlaylistId": "UUKAqou7V9FAWXpZd9xtOg3Q",
+   "handle": "@LittleBabyBum",
+   "title": "Little Baby Bum - Nursery Rhymes & Kids Songs",
+   "name": "Little Baby Bum",
+   "url": "https://www.youtube.com/@LittleBabyBum",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    5
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Little Baby Bum: kinderliedjes en nursery rhymes.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "E-EDboxUgak",
+    "tjtlL1GUX8I",
+    "Rgo3rOpMZm0",
+    "xht-kvfbHKo"
+   ],
+   "topicTags": [
+    "music"
+   ]
+  },
+  {
+   "channelId": "UCpYye8D5fFMUPf9nSfgd4bA",
+   "uploadsPlaylistId": "UUpYye8D5fFMUPf9nSfgd4bA",
+   "handle": "@BabyBus",
+   "title": "BabyBus - Preschool Songs & Learning Cartoons",
+   "name": "BabyBus",
+   "url": "https://www.youtube.com/@BabyBus",
+   "languages": [
+    "en"
+   ],
+   "ageRange": [
+    1,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "BabyBus: liedjes en leerzame tekenfilms.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "music",
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UCF8l-YD3e3LK1LnxFhNaNDQ",
+   "uploadsPlaylistId": "UUF8l-YD3e3LK1LnxFhNaNDQ",
+   "handle": "@jufroos",
+   "title": "Juf Roos",
+   "name": "Juf Roos",
+   "url": "https://www.youtube.com/@jufroos",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Juf Roos: Nederlandse liedjes en dansjes.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [],
+   "topicTags": [
+    "music"
+   ]
+  },
+  {
+   "channelId": "UCmNBltzc6jnZNEXIeH2Xadg",
+   "uploadsPlaylistId": "UUmNBltzc6jnZNEXIeH2Xadg",
+   "handle": "@woezelenpip",
+   "title": "Woezel & Pip TV",
+   "name": "Woezel & Pip",
+   "url": "https://www.youtube.com/@woezelenpip",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "verhalen",
+   "description": "Woezel & Pip: liedjes, verhaaltjes en vriendjesclub.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "Kve4Z5CIr0E",
+    "EJeIfBeX3j0",
+    "1GKBH7Ymw-k",
+    "GRQnJqhsSkM",
+    "QgJVeQP9dYs",
+    "PFqby5F8TxE",
+    "TOt-fFfRbgA",
+    "gqvrxLOcE_A",
+    "5xgBz8CBCDI",
+    "nWg4soHY6b0",
+    "NdYROEDDm5A",
+    "MHlnUKbHCr4",
+    "NDHELGph-cg"
+   ],
+   "note": "Geen geverifieerd vinkje gezien; laatste upload 2024-12-23. Wel made for kids en veel korte filmpjes.",
+   "topicTags": [
+    "animals"
+   ]
+  },
+  {
+   "channelId": "UC1wRRaR34tUWpipXmTTMyOw",
+   "uploadsPlaylistId": "UU1wRRaR34tUWpipXmTTMyOw",
+   "handle": "@NPOZappelin",
+   "title": "NPO Zappelin",
+   "name": "NPO Zappelin",
+   "url": "https://www.youtube.com/@NPOZappelin",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "NPO Zappelin: liedjes en fragmenten van de Nederlandse peuter- en kleuterzender.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "udVM3tjdlBQ",
+    "cweQl62g8_g",
+    "Mdrc_si_NRA"
+   ],
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UC0gXS66PWLi8jcGqTmXYtRQ",
+   "uploadsPlaylistId": "UU0gXS66PWLi8jcGqTmXYtRQ",
+   "handle": "@KabouterPlop",
+   "title": "Kabouter Plop",
+   "name": "Kabouter Plop",
+   "url": "https://www.youtube.com/@KabouterPlop",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Kabouter Plop: liedjes en knutsels.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "AalXbedSnc0",
+    "xh1t5ksRuVg",
+    "G5_KTSuUpPA",
+    "a3BNpyutE9o",
+    "Nt8BYsz95xI"
+   ],
+   "topicTags": [
+    "music"
+   ]
+  },
+  {
+   "channelId": "UCWZsXBOtFP2wN7fMICLNPVw",
+   "uploadsPlaylistId": "UUWZsXBOtFP2wN7fMICLNPVw",
+   "handle": "@DikkieDik",
+   "title": "Dikkie Dik",
+   "name": "Dikkie Dik",
+   "url": "https://www.youtube.com/@DikkieDik",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    2,
+    6
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "category": "liedjes",
+   "description": "Dikkie Dik: liedjes en verhaaltjes.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "_EM1XFQVnQA",
+    "VwrhaaM3uAA",
+    "Et9aBa4n1cA",
+    "wS98t_B2Itg",
+    "X42OnBx8ncY",
+    "9ASx1y80G6w",
+    "2ieY3t9-DCU",
+    "sY8SsBP4ZNg",
+    "Xga69JDEVBM",
+    "iyUFM9SO3Z4"
+   ],
+   "topicTags": [
+    "animals"
+   ]
+  }
+ ]
+}
