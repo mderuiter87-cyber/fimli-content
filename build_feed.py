@@ -190,7 +190,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--channels", default="channels.json")
     parser.add_argument("--out", default="feed.json")
-    parser.add_argument("--per-channel", type=int, default=15, help="nieuwste uploads per kanaal (max 50)")
+    parser.add_argument("--per-channel", type=int, default=50, help="nieuwste uploads per kanaal (max 50)")
     parser.add_argument("--min-videos", type=int, default=10, help="bij minder filmpjes blijft de oude feed staan")
     args = parser.parse_args(argv)
 
