@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updatedAt": "2026-12-15T22:30:00+01:00",
+ "version": 5,
+ "updatedAt": "2026-12-17T13:55:00+01:00",
  "app": "Fimli",
  "bundleId": "nl.fimli.app",
  "enabledLanguages": [
@@ -1788,6 +1788,307 @@
    "enabled": true,
    "sampleSuitableVideoIds": [],
    "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCceqaG2CbXdKeIV3wv7F-vA",
+   "uploadsPlaylistId": "UUceqaG2CbXdKeIV3wv7F-vA",
+   "handle": "@CartoonNetworkBEN",
+   "title": "Cartoon Network Nederland",
+   "name": "Cartoon Network Nederland",
+   "url": "https://www.youtube.com/@CartoonNetworkBEN",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Officieel Cartoon Network Benelux-kanaal: Nederlandstalige clips en afleveringen van o.a. Gumball, Tijd voor Avontuur, Regular Show en Teen Titans Go!",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "VuuiciHYwVI",
+    "DjOTdpnjdhg",
+    "QTmAvGhq2jU"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Gecheckt: made for kids en insluitbaar, beschrijvingen Nederlands. Een enkele bioscooptrailer (The Cat in the Hat) tussen de uploads.",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCD69tZl3tqlb3LJXf8U6Hqg",
+   "uploadsPlaylistId": "UUD69tZl3tqlb3LJXf8U6Hqg",
+   "handle": "@disneykidsbenl",
+   "title": "Disney Kids België-Nederland",
+   "name": "Disney Kids België-Nederland",
+   "url": "https://www.youtube.com/@disneykidsbenl",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Officieel Disney-kanaal voor België en Nederland: Nederlandstalige clips en compilaties van o.a. Miraculous, Phineas & Ferb, Groen in de Grote Stad en Big Hero 6.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "uZn8liWj4MQ",
+    "aq1Y7VEaHqQ",
+    "wvkkSL4pJKw"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Gecheckt: vrijwel alles made for kids en insluitbaar. Af en toe een Franstalige clip (België) tussen de Nederlandstalige uploads.",
+   "topicTags": [
+    "family",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCCFUKjvGTGygLg-Yh1TGd7A",
+   "uploadsPlaylistId": "UUCFUKjvGTGygLg-Yh1TGd7A",
+   "handle": "@Miraculous_NL",
+   "title": "MIRACULOUS – Verhalen over Ladybug en Cat Noir",
+   "name": "Miraculous Ladybug Nederlands",
+   "url": "https://www.youtube.com/@Miraculous_NL",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "avontuur",
+   "description": "Officieel Nederlands Miraculous-kanaal: clips, liedjes en compilaties van Ladybug en Cat Noir.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "VW_zITT_YGg",
+    "3Vw92xdXsqA",
+    "l0BkpCOfn2w"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Gecheckt: made for kids en insluitbaar, Nederlandstalig.",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UC_530SGfySfrsI5km21fiXw",
+   "uploadsPlaylistId": "UU_530SGfySfrsI5km21fiXw",
+   "handle": "@MashaBearDUTCH",
+   "title": "Masha en de Beer",
+   "name": "Masha en de Beer",
+   "url": "https://www.youtube.com/@MashaBearDUTCH",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Nederlandstalige afleveringen van Masha en de Beer.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "bZgD8Nk5JVU",
+    "fsh_Qd0gc4Y",
+    "ubMTpKKQoaY"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Gecheckt: made for kids en insluitbaar, Nederlandstalig. Afleveringen zijn ca. 10-20 minuten, dus zichtbaar als de ouder de maximale lengte boven 7 minuten zet.",
+   "topicTags": [
+    "animals",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCTfMaiRjr3goFg_Iqie2I8g",
+   "uploadsPlaylistId": "UUTfMaiRjr3goFg_Iqie2I8g",
+   "handle": "@NickelodeonNederlands",
+   "title": "Nickelodeon Nederlands",
+   "name": "Nickelodeon Nederlands",
+   "url": "https://www.youtube.com/@NickelodeonNederlands",
+   "languages": [
+    "nl"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Officieel Nederlandstalig Nickelodeon-kanaal: compilaties van o.a. SpongeBob, De Patrick Ster Show en Teenage Mutant Ninja Turtles.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "qlJRzXIUpfU",
+    "a_a_aoPhsF8"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Gecheckt: made for kids en insluitbaar, Nederlandstalig. Vooral compilaties van 1-4 uur; alleen de compilaties van 10-35 minuten komen in de feed.",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCtlth0w7_mYqpHPViMhQ99Q",
+   "uploadsPlaylistId": "UUtlth0w7_mYqpHPViMhQ99Q",
+   "handle": "@Oddbods",
+   "title": "Oddbods - Official Channel",
+   "name": "Oddbods",
+   "url": "https://www.youtube.com/@Oddbods",
+   "languages": [
+    "geen"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Oddbods: grappige animatie zonder gesproken taal.",
+   "officialVerified": false,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "HxUIKHNe0to",
+    "oLhJeKD8PNo",
+    "v5PdsmiowvA"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Woordloos. Gecheckt: made for kids en insluitbaar. Meeste afleveringen ca. 7-23 minuten.",
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCcKJJuOe2tOqgrKw0Gks-sw",
+   "uploadsPlaylistId": "UUcKJJuOe2tOqgrKw0Gks-sw",
+   "handle": "@ZigandSharko",
+   "title": "Zig & Sharko",
+   "name": "Zig & Sharko",
+   "url": "https://www.youtube.com/@ZigandSharko",
+   "languages": [
+    "geen"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Zig & Sharko: slapstick zonder gesproken taal.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "rdddxxYo6Cc",
+    "NBFSNoskqaY",
+    "x9f-3lRjEZw"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Woordloos. Gecheckt: made for kids en insluitbaar. Compilaties van ca. 20 minuten (of 60+ minuten, die vallen af).",
+   "topicTags": [
+    "animals",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCph-WGR0oCbJDpaWmNHb5zg",
+   "uploadsPlaylistId": "UUph-WGR0oCbJDpaWmNHb5zg",
+   "handle": "@Larvatuba",
+   "title": "Larva TUBA",
+   "name": "Larva",
+   "url": "https://www.youtube.com/@Larvatuba",
+   "languages": [
+    "geen"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Larva (tubaN): korte animatie zonder gesproken taal.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "kn-6ffDm_XA",
+    "0DDvUwVeXME",
+    "TJUXsabZgTg"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Woordloos. Gecheckt: made for kids en insluitbaar. Compilaties van ca. 8-10 minuten. Sommige grapjes zijn vies (scheten, snot).",
+   "topicTags": [
+    "animals",
+    "play"
+   ]
+  },
+  {
+   "channelId": "UCNEKMkg_DG8eAyR1BNWsSvw",
+   "uploadsPlaylistId": "UUNEKMkg_DG8eAyR1BNWsSvw",
+   "handle": "@oggy",
+   "title": "OGGY",
+   "name": "Oggy and the Cockroaches",
+   "url": "https://www.youtube.com/@oggy",
+   "languages": [
+    "geen"
+   ],
+   "ageRange": [
+    7,
+    9
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "category": "verhalen",
+   "description": "Officieel Oggy-kanaal: Oggy and the Cockroaches, slapstick zonder gesproken taal.",
+   "officialVerified": true,
+   "enabled": true,
+   "sampleSuitableVideoIds": [
+    "7LyYz0h0AbU",
+    "nwfBgq3mquM",
+    "EIcduAuKrCU"
+   ],
+   "note": "Toegevoegd 17-12-2026 voor 7-9 jaar. Woordloos. Gecheckt: made for kids en insluitbaar. Compilaties van ca. 20 minuten (of 60+ minuten, die vallen af).",
+   "topicTags": [
+    "animals",
     "play"
    ]
   }
