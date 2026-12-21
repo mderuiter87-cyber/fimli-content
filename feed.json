@@ -1,7 +1,297 @@
 {
- "version": 29962688,
- "generatedAt": "2026-12-20T10:08:56Z",
+ "version": 29964229,
+ "generatedAt": "2026-12-21T11:49:04Z",
  "videos": [
+  {
+   "youtubeId": "sF1TPGO_V1A",
+   "channelId": "UCyG6ZCj6weaA2_JvnUWWlVA",
+   "publishedAt": "2026-12-21T09:00:32Z",
+   "durationSeconds": 307,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "en"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "animals",
+    "family"
+   ]
+  },
+  {
+   "youtubeId": "OG7fbJykMwM",
+   "channelId": "UCpYye8D5fFMUPf9nSfgd4bA",
+   "publishedAt": "2026-12-21T08:08:59Z",
+   "durationSeconds": 2386,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "en"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "music",
+    "animals"
+   ]
+  },
+  {
+   "youtubeId": "jkoeOP53X3A",
+   "channelId": "UCph-WGR0oCbJDpaWmNHb5zg",
+   "publishedAt": "2026-12-21T08:00:24Z",
+   "durationSeconds": 648,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "geen"
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "topicTags": [
+    "animals",
+    "play"
+   ]
+  },
+  {
+   "youtubeId": "QsqFlWJ9aVU",
+   "channelId": "UCtlth0w7_mYqpHPViMhQ99Q",
+   "publishedAt": "2026-12-20T18:00:06Z",
+   "durationSeconds": 446,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "geen"
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "youtubeId": "Kcllp9aLRp8",
+   "channelId": "UCCFUKjvGTGygLg-Yh1TGd7A",
+   "publishedAt": "2026-12-20T14:15:30Z",
+   "durationSeconds": 1191,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "nl"
+   ],
+   "levels": [
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "youtubeId": "OT0FTVWwVz8",
+   "channelId": "UCT3w8xSeYPl1gFnkPwDV_dA",
+   "publishedAt": "2026-12-20T14:00:37Z",
+   "durationSeconds": 483,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "nl"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "music",
+    "family"
+   ]
+  },
+  {
+   "youtubeId": "wo0gi07WSKs",
+   "channelId": "UC1wRRaR34tUWpipXmTTMyOw",
+   "publishedAt": "2026-12-20T14:00:07Z",
+   "durationSeconds": 593,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "nl"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "play"
+   ]
+  },
+  {
+   "youtubeId": "TweunDW-EAo",
+   "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+   "publishedAt": "2026-12-20T12:30:15Z",
+   "durationSeconds": 1403,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [
+    "AU"
+   ],
+   "languages": [
+    "en"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "letters",
+    "counting"
+   ]
+  },
+  {
+   "youtubeId": "NMHyxQloKxc",
+   "channelId": "UCSVSJ1OCSv5ClFgKFTHIDew",
+   "publishedAt": "2026-12-20T12:00:30Z",
+   "durationSeconds": 216,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "en"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "animals",
+    "rescue"
+   ]
+  },
+  {
+   "youtubeId": "kvqjjfS7D1c",
+   "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+   "publishedAt": "2026-12-20T12:00:30Z",
+   "durationSeconds": 1845,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "en"
+   ],
+   "levels": [
+    "2A",
+    "2B",
+    "2C",
+    "3A",
+    "3B",
+    "3C"
+   ],
+   "topicTags": [
+    "letters",
+    "reading"
+   ]
+  },
+  {
+   "youtubeId": "prsT1jPd7h0",
+   "channelId": "UCHnhz7XCP6Zx6l22npF-yWA",
+   "publishedAt": "2026-12-20T11:00:38Z",
+   "durationSeconds": 149,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "ar"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "music",
+    "animals"
+   ]
+  },
+  {
+   "youtubeId": "x-iK2JrTvZc",
+   "channelId": "UCpYye8D5fFMUPf9nSfgd4bA",
+   "publishedAt": "2026-12-20T10:30:31Z",
+   "durationSeconds": 178,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "en"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "music",
+    "animals"
+   ]
+  },
   {
    "youtubeId": "ZSMK0wujohQ",
    "channelId": "UCOk55dAgB8VnMlhaTEMeX5A",
@@ -5154,30 +5444,6 @@
    ]
   },
   {
-   "youtubeId": "--X1pszrGMs",
-   "channelId": "UC1wRRaR34tUWpipXmTTMyOw",
-   "publishedAt": "2026-12-05T14:00:19Z",
-   "durationSeconds": 918,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "nl"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "play"
-   ]
-  },
-  {
    "youtubeId": "8o6pjNlVRj0",
    "channelId": "UCT3w8xSeYPl1gFnkPwDV_dA",
    "publishedAt": "2026-12-05T14:00:19Z",
@@ -5200,6 +5466,30 @@
    "topicTags": [
     "music",
     "family"
+   ]
+  },
+  {
+   "youtubeId": "--X1pszrGMs",
+   "channelId": "UC1wRRaR34tUWpipXmTTMyOw",
+   "publishedAt": "2026-12-05T14:00:19Z",
+   "durationSeconds": 918,
+   "madeForKids": true,
+   "embeddable": true,
+   "regionsAllow": [],
+   "regionsBlock": [],
+   "languages": [
+    "nl"
+   ],
+   "levels": [
+    "1A",
+    "1B",
+    "1C",
+    "2A",
+    "2B",
+    "2C"
+   ],
+   "topicTags": [
+    "play"
    ]
   },
   {
@@ -7275,27 +7565,6 @@
     "2A",
     "2B",
     "2C"
-   ],
-   "topicTags": [
-    "play"
-   ]
-  },
-  {
-   "youtubeId": "lP0PqABPXE8",
-   "channelId": "UCCFUKjvGTGygLg-Yh1TGd7A",
-   "publishedAt": "2026-11-30T13:30:11Z",
-   "durationSeconds": 105,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "nl"
-   ],
-   "levels": [
-    "3A",
-    "3B",
-    "3C"
    ],
    "topicTags": [
     "play"
@@ -11033,29 +11302,6 @@
    ]
   },
   {
-   "youtubeId": "RNKVDp3mrCQ",
-   "channelId": "UCOk55dAgB8VnMlhaTEMeX5A",
-   "publishedAt": "2026-11-18T13:00:20Z",
-   "durationSeconds": 720,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [
-    "GB"
-   ],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C"
-   ],
-   "topicTags": [
-    "play"
-   ]
-  },
-  {
    "youtubeId": "egJFObGRBZI",
    "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
    "publishedAt": "2026-11-18T12:30:16Z",
@@ -12624,32 +12870,6 @@
    ]
   },
   {
-   "youtubeId": "pryi2bm7R10",
-   "channelId": "UC1wRRaR34tUWpipXmTTMyOw",
-   "publishedAt": "2026-11-11T14:00:13Z",
-   "durationSeconds": 667,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [
-    "NL"
-   ],
-   "regionsBlock": [],
-   "languages": [
-    "nl"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "play"
-   ]
-  },
-  {
    "youtubeId": "hL81JSfo4Xk",
    "channelId": "UCHnhz7XCP6Zx6l22npF-yWA",
    "publishedAt": "2026-11-11T11:00:35Z",
@@ -13531,31 +13751,6 @@
    ]
   },
   {
-   "youtubeId": "JMbRCt8MAgQ",
-   "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-   "publishedAt": "2026-11-07T07:00:11Z",
-   "durationSeconds": 187,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "2A",
-    "2B",
-    "2C",
-    "3A",
-    "3B",
-    "3C"
-   ],
-   "topicTags": [
-    "counting",
-    "math"
-   ]
-  },
-  {
    "youtubeId": "H9tCR__GBcs",
    "channelId": "UC_530SGfySfrsI5km21fiXw",
    "publishedAt": "2026-11-07T07:00:07Z",
@@ -14339,31 +14534,6 @@
    "topicTags": [
     "family",
     "play"
-   ]
-  },
-  {
-   "youtubeId": "dwZD7wyzDts",
-   "channelId": "UCbCmjCuTUZos6Inko4u57UQ",
-   "publishedAt": "2026-11-02T13:00:28Z",
-   "durationSeconds": 60,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "music",
-    "family"
    ]
   },
   {
@@ -15427,83 +15597,6 @@
    ]
   },
   {
-   "youtubeId": "uSJJWLaR_C8",
-   "channelId": "UCceqaG2CbXdKeIV3wv7F-vA",
-   "publishedAt": "2026-10-28T15:57:51Z",
-   "durationSeconds": 1237,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [
-    "AO",
-    "AW",
-    "BF",
-    "BI",
-    "BJ",
-    "CD",
-    "CF",
-    "CG",
-    "CI",
-    "CM",
-    "CV",
-    "DJ",
-    "DZ",
-    "EG",
-    "ER",
-    "ET",
-    "GA",
-    "GB",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
-    "GW",
-    "IT",
-    "KE",
-    "KM",
-    "LS",
-    "LY",
-    "MA",
-    "MG",
-    "MU",
-    "MW",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "PG",
-    "RE",
-    "RW",
-    "SC",
-    "SL",
-    "SN",
-    "SO",
-    "SS",
-    "ST",
-    "SZ",
-    "TD",
-    "TG",
-    "TN",
-    "TZ",
-    "UG",
-    "YT",
-    "ZA",
-    "ZM",
-    "ZW"
-   ],
-   "languages": [
-    "nl"
-   ],
-   "levels": [
-    "3A",
-    "3B",
-    "3C"
-   ],
-   "topicTags": [
-    "play"
-   ]
-  },
-  {
    "youtubeId": "D5ubz8AUqFo",
    "channelId": "UCKvUKaPt2KzudgmnvGewQcQ",
    "publishedAt": "2026-10-28T15:00:24Z",
@@ -15982,31 +16075,6 @@
    ]
   },
   {
-   "youtubeId": "DnieiBn1yiM",
-   "channelId": "UCT3w8xSeYPl1gFnkPwDV_dA",
-   "publishedAt": "2026-10-25T14:00:04Z",
-   "durationSeconds": 405,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "nl"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "music",
-    "family"
-   ]
-  },
-  {
    "youtubeId": "kbxt9dljNgc",
    "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
    "publishedAt": "2026-10-25T12:00:37Z",
@@ -16467,33 +16535,6 @@
    ],
    "topicTags": [
     "animals",
-    "family",
-    "play"
-   ]
-  },
-  {
-   "youtubeId": "T-aAd8S4uNs",
-   "channelId": "UCYvpkMpzo1S_rmcj2Axmbig",
-   "publishedAt": "2026-10-22T21:00:30Z",
-   "durationSeconds": 105,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [
-    "AU"
-   ],
-   "languages": [
-    "es"
-   ],
-   "levels": [
-    "2A",
-    "2B",
-    "2C",
-    "3A",
-    "3B",
-    "3C"
-   ],
-   "topicTags": [
     "family",
     "play"
    ]
@@ -17000,31 +17041,6 @@
    "topicTags": [
     "letters",
     "reading"
-   ]
-  },
-  {
-   "youtubeId": "qMrkCMWiZ7Y",
-   "channelId": "UCpYye8D5fFMUPf9nSfgd4bA",
-   "publishedAt": "2026-10-18T10:30:36Z",
-   "durationSeconds": 1923,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "music",
-    "animals"
    ]
   },
   {
@@ -18664,30 +18680,6 @@
    ]
   },
   {
-   "youtubeId": "sZ_vc1FHOW8",
-   "channelId": "UCTjqRlLLqGUv2fkklU-Ntiw",
-   "publishedAt": "2026-10-03T14:00:25Z",
-   "durationSeconds": 2160,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "animals"
-   ]
-  },
-  {
    "youtubeId": "GSlAAO4sqqw",
    "channelId": "UCvlE5gTbOvjiolFlEm-c_Ow",
    "publishedAt": "2026-10-03T10:00:10Z",
@@ -18807,30 +18799,6 @@
    "topicTags": [
     "music",
     "colors"
-   ]
-  },
-  {
-   "youtubeId": "ACcu9AaNoGY",
-   "channelId": "UCKvUKaPt2KzudgmnvGewQcQ",
-   "publishedAt": "2026-10-02T14:00:37Z",
-   "durationSeconds": 2160,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "nl"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "animals"
    ]
   },
   {
@@ -19371,56 +19339,6 @@
    ]
   },
   {
-   "youtubeId": "XnZw84bjoRk",
-   "channelId": "UCHnhz7XCP6Zx6l22npF-yWA",
-   "publishedAt": "2026-09-27T11:00:06Z",
-   "durationSeconds": 1560,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "ar"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "music",
-    "animals"
-   ]
-  },
-  {
-   "youtubeId": "SbwgW4cHmqY",
-   "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-   "publishedAt": "2026-09-27T11:00:00Z",
-   "durationSeconds": 1256,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "2A",
-    "2B",
-    "2C",
-    "3A",
-    "3B",
-    "3C"
-   ],
-   "topicTags": [
-    "letters",
-    "reading"
-   ]
-  },
-  {
    "youtubeId": "vVM243RSKxc",
    "channelId": "UCvlE5gTbOvjiolFlEm-c_Ow",
    "publishedAt": "2026-09-26T10:00:10Z",
@@ -19443,28 +19361,6 @@
    "topicTags": [
     "play",
     "family"
-   ]
-  },
-  {
-   "youtubeId": "cYgFVGTo4Z4",
-   "channelId": "UCph-WGR0oCbJDpaWmNHb5zg",
-   "publishedAt": "2026-09-26T08:00:07Z",
-   "durationSeconds": 688,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "geen"
-   ],
-   "levels": [
-    "3A",
-    "3B",
-    "3C"
-   ],
-   "topicTags": [
-    "animals",
-    "play"
    ]
   },
   {
@@ -26619,31 +26515,6 @@
    ]
   },
   {
-   "youtubeId": "hjp_Sjhv3yo",
-   "channelId": "UCTsPDENL6UTfdIExrWO2NlQ",
-   "publishedAt": "2026-07-23T07:00:02Z",
-   "durationSeconds": 820,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "es"
-   ],
-   "levels": [
-    "2A",
-    "2B",
-    "2C",
-    "3A",
-    "3B",
-    "3C"
-   ],
-   "topicTags": [
-    "play",
-    "family"
-   ]
-  },
-  {
    "youtubeId": "FxIDi695xwQ",
    "channelId": "UCyG6ZCj6weaA2_JvnUWWlVA",
    "publishedAt": "2026-07-23T05:00:31Z",
@@ -27351,31 +27222,6 @@
    "channelId": "UCyG6ZCj6weaA2_JvnUWWlVA",
    "publishedAt": "2026-07-16T05:00:06Z",
    "durationSeconds": 315,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "en"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "animals",
-    "family"
-   ]
-  },
-  {
-   "youtubeId": "p7w1iCTlkUE",
-   "channelId": "UCyG6ZCj6weaA2_JvnUWWlVA",
-   "publishedAt": "2026-07-15T13:00:23Z",
-   "durationSeconds": 1915,
    "madeForKids": true,
    "embeddable": true,
    "regionsAllow": [],
@@ -32820,32 +32666,6 @@
    "topicTags": [
     "music",
     "colors"
-   ]
-  },
-  {
-   "youtubeId": "gjVY4TqipXU",
-   "channelId": "UC2mcPN2YDX31oaLnfZScx_g",
-   "publishedAt": "2026-05-05T14:39:35Z",
-   "durationSeconds": 1481,
-   "madeForKids": true,
-   "embeddable": true,
-   "regionsAllow": [],
-   "regionsBlock": [],
-   "languages": [
-    "ar"
-   ],
-   "levels": [
-    "1A",
-    "1B",
-    "1C",
-    "2A",
-    "2B",
-    "2C"
-   ],
-   "topicTags": [
-    "music",
-    "letters",
-    "counting"
    ]
   },
   {
